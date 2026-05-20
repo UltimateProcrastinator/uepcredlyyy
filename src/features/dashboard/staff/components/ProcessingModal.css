@@ -1,0 +1,145 @@
+/* ── Overlay ─────────────────────────────────────── */
+.pm-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* ── Card ────────────────────────────────────────── */
+.pm-card {
+  background: white;
+  border-radius: 16px;
+  padding: 28px;
+  width: 100%;
+  max-width: 460px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ── Title ───────────────────────────────────────── */
+.pm-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0;
+}
+
+/* ── Request summary ─────────────────────────────── */
+.pm-summary {
+  background: #f7f9fc;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pm-summary-ref {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a202c;
+  margin: 0;
+}
+
+.pm-summary-ref-id {
+  color: #00A3FF;
+}
+
+.pm-summary-doc {
+  font-size: 13px;
+  color: #718096;
+  margin: 0;
+}
+
+/* ── Field groups ────────────────────────────────── */
+.pm-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.pm-field-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1a202c;
+  margin: 0;
+}
+
+/* ── Select ──────────────────────────────────────── */
+.pm-select {
+  width: 100%;
+  height: 40px;
+  padding: 0 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #1a202c;
+  background: white;
+  outline: none;
+  cursor: pointer;
+}
+
+.pm-select:focus {
+  border-color: #00A3FF;
+}
+
+/* ── Textarea ────────────────────────────────────── */
+.pm-textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #1a202c;
+  resize: vertical;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.pm-textarea:focus {
+  border-color: #00A3FF;
+}
+
+/* ── Action buttons ──────────────────────────────── */
+.pm-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.pm-update-btn {
+  flex: 1;
+  height: 44px;
+  background: linear-gradient(135deg, #00A3FF, #00D1C1);
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.pm-update-btn:hover {
+  opacity: 0.9;
+}
+
+.pm-cancel-btn {
+  flex: 1;
+  height: 44px;
+  background: white;
+  color: #1a202c;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.pm-cancel-btn:hover {
+  background: #f7fafc;
+}

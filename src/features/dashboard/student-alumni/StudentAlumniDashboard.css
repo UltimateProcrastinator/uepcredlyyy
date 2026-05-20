@@ -1,0 +1,84 @@
+/* ─── Student Dashboard ───────────────────────────── */
+.student-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  flex: 1;                         /* fills remaining height inside dashboard-content */
+}
+
+/* ─── Table ──────────────────────────────────────── */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.requests-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.requests-table th {
+  text-align: left;
+  padding: 10px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #a0aec0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #f0f0f0;
+  white-space: nowrap;
+}
+
+.requests-table td {
+  padding: 14px;
+  color: #4a5568;
+  border-bottom: 1px solid #f9f9f9;
+  white-space: nowrap;
+}
+
+.requests-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.requests-table tbody tr:hover td {
+  background-color: #fafcff;
+}
+
+/* ─── Empty state ────────────────────────────────── */
+.table-empty {
+  text-align: center;
+  color: #a0aec0;
+  padding: 48px 0 !important;
+  font-size: 14px;
+}
+
+/* ─── Status Badge ───────────────────────────────── */
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-pending      { background: #FFF8EC; color: #F5A623; }
+.status-in-progress  { background: #EBF4FF; color: #4A90D9; }
+.status-completed    { background: #EAFAF1; color: #27AE60; }
+.status-rejected     { background: #FEECEC; color: #E74C3C; }
+
+/* ─── Action Button ──────────────────────────────── */
+.action-btn {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #00A3FF;
+  background: #EBF4FF;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.action-btn:hover {
+  background: #d6ecff;
+}

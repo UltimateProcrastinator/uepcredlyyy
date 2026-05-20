@@ -1,0 +1,12 @@
+.staff-dashboard-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px;
+}
+
+.coming-soon {
+  padding: 32px;
+  color: #aaa;
+  font-size: 15px;
+}

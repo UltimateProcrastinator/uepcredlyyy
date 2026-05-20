@@ -1,0 +1,37 @@
+/* Registration.css — only registration-specific styles */
+
+.registration-form-container {
+  width: 650px;
+  height: 75vh;
+  margin: auto 0;
+  padding: 20px 90px;
+  background-color: white;
+  border-radius: 8px;
+}
+
+.registration-form-header {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+/* Two-column grid for fields */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px 24px;
+  margin-bottom: 30px;
+}
+
+.registration-field {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Centered submit button (overrides the global full-width) */
+.registration-button {
+  width: 250px;
+  display: block;
+  margin: 0 auto;
+}
