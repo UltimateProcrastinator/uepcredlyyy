@@ -1,0 +1,18 @@
+/* StaffDashboard.css
+   Layout styles for the staff dashboard's main content area.
+*/
+
+/* Wraps StatCards and RecentActivity with spacing */
+.staff-dashboard-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px;
+}
+
+/* Shown on pages that are still being built (placeholder) */
+.coming-soon {
+  padding: 32px;
+  color: #aaa;
+  font-size: 15px;
+}
