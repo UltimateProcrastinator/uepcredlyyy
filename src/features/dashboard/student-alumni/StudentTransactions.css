@@ -1,0 +1,95 @@
+/* ─── Transactions Page ──────────────────────────── */
+.transactions {
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.transactions-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a202c;
+  margin: 0 0 24px 0;
+}
+
+/* ─── Table ──────────────────────────────────────── */
+.table-wrapper {
+  overflow-x: auto;   /* scroll sideways on small screens */
+}
+
+.transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.transactions-table th {
+  text-align: left;
+  padding: 10px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #a0aec0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #f0f0f0;
+  white-space: nowrap;
+}
+
+.transactions-table td {
+  padding: 14px;
+  color: #4a5568;
+  border-bottom: 1px solid #f9f9f9;
+  white-space: nowrap;
+}
+
+.transactions-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.transactions-table tbody tr:hover td {
+  background-color: #fafcff;
+}
+
+/* Empty state */
+.table-empty {
+  text-align: center;
+  color: #a0aec0;
+  padding: 64px 0;
+  font-size: 14px;
+}
+
+/* ─── Status Badge ───────────────────────────────── */
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-pending     { background: #FFF8EC; color: #F5A623; }
+.status-in-progress { background: #EBF4FF; color: #4A90D9; }
+.status-completed   { background: #EAFAF1; color: #27AE60; }
+.status-rejected    { background: #FEECEC; color: #E74C3C; }
+
+/* ─── Action Button ──────────────────────────────── */
+.action-btn {
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #00A3FF;
+  background: #EBF4FF;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  /* reset global button styles */
+  width: auto;
+  height: auto;
+  border-radius: 6px;
+}
+
+.action-btn:hover {
+  background: #d6ecff;
+}

@@ -1,0 +1,64 @@
+/* Login.css — only login-specific styles */
+
+.login-form-container {
+  width: 100%;
+  min-height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Blurred background title */
+.login-page-title {
+  margin-top: -150px;
+  text-align: center;
+  font-size: 128px;
+  font-weight: 900;
+  filter: blur(3px);
+  white-space: nowrap;
+}
+
+.login-page-title .UEP {
+  background: linear-gradient(to bottom, #00A3FF, #00D1C1);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Form card */
+.login-form {
+  width: 400px;
+  min-height: 470px;
+  margin-top: 50px;
+  padding: 20px 50px;
+  border-radius: 12px;
+  box-shadow: 0px 0px 15px 5px rgba(0, 0, 0, 0.15);
+}
+
+.login-form-header {
+  font-size: 35px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.login-form-subheader {
+  font-size: 18px;
+  font-weight: lighter;
+  color: #696969;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.login-field {
+  margin-bottom: 20px;
+}
+
+.login-button {
+  margin: 10px 0;
+}

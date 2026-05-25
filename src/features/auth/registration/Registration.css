@@ -1,0 +1,59 @@
+/* Registration.css
+   Styles specific to the registration page.
+   Global styles (fonts, colors, buttons, etc.) are in Global.css.
+*/
+
+/* The outer wrapper that centers the form on the page */
+.registration-form-container {
+  width: 650px;
+  height: 75vh;
+  margin: auto 0;
+  padding: 20px 90px;
+  background-color: white;
+  border-radius: 8px;
+}
+
+/* The heading at the top of the form */
+.registration-form-header {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 40px;
+}
+
+/* Two-column layout for the input fields */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* two equal columns */
+  gap: 18px 24px;                 /* row gap, column gap */
+  margin-bottom: 30px;
+}
+
+/* Each individual field wrapper */
+.registration-field {
+  display: flex;
+  flex-direction: column; /* label on top, input below */
+}
+
+/* The submit button — centered and not full-width */
+.registration-button {
+  width: 250px;
+  display: block;
+  margin: 0 auto; /* centers the button horizontally */
+}
+
+/* Error message shown when something goes wrong */
+.error-message {
+  color: #e53e3e;       /* red */
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* Success message shown when registration is submitted */
+.success-message {
+  color: #38a169;       /* green */
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 12px;
+}

@@ -1,0 +1,216 @@
+/* ─── Sidebar Layout ─────────────────────────────── */
+.sidebar {
+  width: 300px;
+  height: 100vh;
+  background: white;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: fixed;
+  left: 0;
+  top: 0;
+}
+
+.sidebar-top {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.sidebar-bottom {
+  padding-bottom: 24px;
+}
+
+/* ─── Role Tag ───────────────────────────────────── */
+.sidebar-role-tag-container {
+  padding: 16px 28px 5px 20px;
+  text-align: right;
+  margin-bottom: -20px;
+}
+
+.sidebar-role-tag {
+  font-size: 12px;
+  font-weight: 600;
+  color: #00A3FF;
+}
+
+/* ─── Header (Logo) ──────────────────────────────── */
+.sidebar-header {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.sidebar-header-icon {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.sidebar-logo {
+  font-size: 28px;
+  font-weight: 800;
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+}
+
+.sidebar-logo-uep {
+  background: linear-gradient(135deg, #00A3FF, #00D1C1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sidebar-logo-credly {
+  color: #1a1a2e;
+}
+
+/* ─── Navigation ─────────────────────────────────── */
+.sidebar-nav {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-nav-item {
+  width: 250px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 0 20px;
+  border-radius: 10px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: #4a5568;
+  text-align: left;
+}
+
+.sidebar-nav-item:hover,
+.sidebar-nav-item-active {
+  box-shadow: 0px 0px 15px 5px rgba(0, 0, 0, 0.15);
+}
+
+.sidebar-nav-item:hover {
+  background-color: #f7fafc;
+}
+
+.sidebar-nav-item-active {
+  background-color: #E6FCFF;
+  color: #00A9FF;
+}
+
+.sidebar-nav-label {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* ─── Nav Icons ──────────────────────────────────── */
+.sidebar-nav-icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sidebar-icon-img {
+  width: 23px;
+  height: 23px;
+}
+
+/* Tint icon blue when tab is active */
+.sidebar-nav-item-active .sidebar-icon-img {
+  filter: brightness(0) saturate(100%) invert(47%) sepia(98%) saturate(1576%) hue-rotate(185deg) brightness(101%) contrast(101%);
+}
+
+/* ─── Divider ────────────────────────────────────── */
+.sidebar-divider {
+  border: 1px solid #f0f0f0;
+  margin: 8px 20px;
+}
+
+/* ─── User Profile ───────────────────────────────── */
+.sidebar-user-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 30px;
+  cursor: pointer;
+  border-radius: 10px;
+  margin: 20px 20px;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sidebar-user-profile:hover {
+  background-color: #f7fafc;
+  box-shadow: 0px 0px 15px 5px rgba(0, 0, 0, 0.10);
+}
+
+/* Active state — matches nav items */
+.sidebar-user-profile.sidebar-nav-item-active {
+  background-color: #E6FCFF;
+  box-shadow: 0px 0px 15px 5px rgba(0, 0, 0, 0.15);
+}
+
+.sidebar-user-profile.sidebar-nav-item-active .sidebar-user-name {
+  color: #00A9FF;
+}
+
+.sidebar-user-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #00A3FF, #00D1C1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  flex-shrink: 0; /* prevents avatar from squishing */
+}
+
+.sidebar-user-name {
+  font-size: 16px;
+  font-weight: bold;
+  color: #1a202c;
+  margin: 0 0 4px 0;
+}
+
+.sidebar-user-detail {
+  font-size: 12px;
+  color: #718096;
+  margin: 0;
+}
+
+/* ─── Logout Button ──────────────────────────────── */
+.sidebar-logout-btn {
+  width: 250px;
+  height: 60px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border-radius: 10px;
+  border: 1px solid #DBDBDB;
+  background: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  color: black;
+}
+
+.sidebar-logout-btn:hover {
+  background-color: #f5f5f5;
+}
+
+.sidebar-logout-icon {
+  width: 18px;
+  height: 18px;
+}
